@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Votacion - Mundial FIFA 2030 </title>
+    <link rel="icon" type="image/x-icon" href="./img/mundial.png">
+    <link rel="fuente" href="Fonts/Montserrat/static/Montserrat-Regular.ttf">
+    <link rel="fuente" href="Fonts/Montserrat/static/Montserrat-SemiBold.ttf">
+    <link rel="stylesheet" href="src/estilo.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-contenedor">
+            <img src="./img/copa.png" alt="Copa Mundial 2026" class="copa-header">
+            <span class="logo-nav-texto">Mundiales FIFA</span>
+            
+        </div>
+        <nav>
+            <a href="index.html" class="btn-nav">Inicio</a>
+            <a href="noticias.html" class="btn-nav">Noticias</a>
+            <a href="fixture.html" class="btn-nav">Mundial 2026</a>
+            <a href="votacion.html" class="btn-nav">Votación</a>
+            <a href="#mi-contacto" class="btn-nav btn-contacto-header">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Vota por tu Candidato</h1>
+        <p class="subtitulo-votacion">Rellena el formulario con tus datos y elige a la selección que crees que levantará la proxima copa del mundo en 2030.</p>
+
+        <div class="contenedor-formulario">
+            <form action="#" method="POST">
+                <div class="grupo-campo">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="apellido">Apellido</label>
+                    <input type="text" id="apellido" name="apellido" placeholder="Ingresa tu apellido" required>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="email">Gmail / Correo Electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="ejemplo@gmail.com" required>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="candidato">Tu Candidato a ganar el Mundial 2030</label>
+                    <select id="candidato" name="candidato" required>
+                        <option value="" disabled selected>Selecciona un país...</option>
+                        <option value="argentina">Argentina</option>
+                        <option value="alemania">Alemania</option>
+                        <option value="brasil">Brasil</option>
+                        <option value="espana">España</option>
+                        <option value="francia">Francia</option>
+                        <option value="inglaterra">Inglaterra</option>
+                        <option value="italia">Italia</option>
+                        <option value="uruguay">Uruguay</option>
+                        <option value="otro">Otro clasificado</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Voto</button>
+            </form>
+        </div>
+    </main>
+
+    <footer id="mi-contacto">
+        <p class="info-contacto">Contacto: <a href="" class="numero-contacto"> +54 9 11 1234-5678 </a></p>
+        <p>&copy; 2026 Todos los derechos reservados. </p>
+    </footer>
+
+</body>
+</html>
